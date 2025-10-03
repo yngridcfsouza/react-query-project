@@ -1,0 +1,8 @@
+{
+  "users":[
+    { "id": 123, "name": "Yngrid Ferreira Souza", "username": "yngridcfsouza", "blocked": false },
+    { "id": 1234, "name": "Mateus Silva" , "username": "maateusilva", "blocked": false },
+    { "id": 1235, "name": "Rodrigo Costa" , "username": "costarodrigo22", "blocked": false },
+    { "id": 1236, "name": "Guilherme Vieira" , "username": "viieiiragui", "blocked": true }
+  ]
+}
